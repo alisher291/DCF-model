@@ -29,8 +29,8 @@ It supports:
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/dcf-valuation-model.git
-cd dcf-valuation-model
+git clone https://github.com/alisher291/DCF-model.git
+cd DCF-model
 
 # Create virtual environment (recommended)
 python -m venv venv
